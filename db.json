@@ -1,0 +1,64 @@
+{
+  "pessoas": [
+    {
+      "nome": "Ana Souza",
+      "ano_nascimento": 1992,
+      "altura": 1.65,
+      "massa": 62.5
+    },
+    {
+      "nome": "Bruno Oliveira",
+      "ano_nascimento": 1985,
+      "altura": 1.82,
+      "massa": 88.0
+    },
+    {
+      "nome": "Carla Mendes",
+      "ano_nascimento": 2001,
+      "altura": 1.70,
+      "massa": 58.2
+    },
+    {
+      "nome": "Daniel Santos",
+      "ano_nascimento": 1978,
+      "altura": 1.75,
+      "massa": 74.5
+    },
+    {
+      "nome": "Eduarda Lima",
+      "ano_nascimento": 1995,
+      "altura": 1.60,
+      "massa": 54.0
+    },
+    {
+      "nome": "Felipe Costa",
+      "ano_nascimento": 1989,
+      "altura": 1.90,
+      "massa": 95.3
+    },
+    {
+      "nome": "Gabriela Rocha",
+      "ano_nascimento": 2003,
+      "altura": 1.68,
+      "massa": 60.0
+    },
+    {
+      "nome": "Henrique Almeida",
+      "ano_nascimento": 1982,
+      "altura": 1.78,
+      "massa": 82.1
+    },
+    {
+      "nome": "Isabela Martins",
+      "ano_nascimento": 1998,
+      "altura": 1.72,
+      "massa": 65.7
+    },
+    {
+      "nome": "João Pereira",
+      "ano_nascimento": 1990,
+      "altura": 1.85,
+      "massa": 80.0
+    }
+  ]
+}
